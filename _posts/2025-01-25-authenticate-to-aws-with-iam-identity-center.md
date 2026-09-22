@@ -210,7 +210,9 @@ or newer), and configure a session and profile, as described in the next two sec
 ### Configure a session
 
 A _session_ in the AWS CLI roughly corresponds to being authenticated to a single IAM Identity Center access portal
-(which usually corresponds to a single AWS organization). To configure a session, run the `aws configure sso` command:
+(which usually corresponds to a single AWS organization). To configure a session, run the `aws configure sso` command
+(note, if you're in an environment where the browser is on a separate machine from the terminal, such as GitHub
+Codespaces, you must use `aws configure sso --use-device-code`):
 
 ```console
 $ aws configure sso
@@ -314,7 +316,9 @@ $ tofu apply
 
 ### Re-authenticate
 
-If your session expires (e.g., after 12 hours), you can log in again using the `aws sso login` command:
+If your session expires (e.g., after 12 hours), you can log in again using the `aws sso login` command (note: if you're
+in an environment where the browser is on a separate machine from the terminal, such as GitHub Codespaces, you must use
+`aws sso login --use-device-code`):
 
 ```console
 $ aws sso login --sso-session personal
