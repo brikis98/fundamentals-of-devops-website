@@ -1,0 +1,42 @@
+# Platform averages and rating counts as of 2026-12-21.
+- source: Amazon
+  logo: amazon-small.png
+  rating: 4.7
+  rating_count: 31
+  quote: I'm very impressed with this book. It’s sharp, opinionated in a good way, and packed with stuff that clearly comes from someone who’s been in the trenches.
+  author: Amazon customer
+  link_text: Read all reviews
+  url: https://www.amazon.com/dp/1098174593
+
+- source: Goodreads
+  logo: reviews/goodreads.png
+  rating: 4.71
+  rating_count: 21
+  quote: "My verdict: Impressive, data-driven, and historically grounded hands-on guide."
+  author: Sergio Fernández
+  date: 2025-10-30
+  link_text: Read all reviews
+  url: https://www.goodreads.com/book/show/234570781-fundamentals-of-devops-and-software-delivery
+
+- source: IT-Administrator
+  logo: reviews/it-administrator.png
+  quote: Brikman builds the book consistently from the simple to the complex.
+  author: Daniel Richey
+  note: Translated from German
+  link_text: Read full review
+  url: https://www.it-administrator.de/Handbuch-fuer-Software-Delivery-und-Operations
+
+- source: Camilo A. Matajira’s Blog
+  logo: reviews/wordpress.png
+  quote: It is a good introduction for a developer or a CTO.
+  author: Camilo A. Matajira
+  date: 2025-09-01
+  link_text: Read full review
+  url: https://camilomatajira.wordpress.com/2025/09/01/book-review-the-fundamentals-of-devops-and-software-delivery-by-yevgeniy-brikman-2025/
+
+- source: LinkedIn
+  logo: reviews/linkedin.svg
+  quote: an excellent book packed with actionable insights.
+  author: Felix Duchan
+  link_text: Read post
+  url: https://www.linkedin.com/posts/felix-duchan_continuous-learning-in-tech-my-current-activity-7378409845332402176-4NN9

@@ -1,0 +1,18 @@
+{% assign review = include.item %}
+<article class="book-entry py2 border-bottom border-gray">
+  {% include image.html path=review.logo alt="" class="entry-logo" loading="lazy" %}
+  <div>
+    <div class="review-heading">
+      <h3 class="m0">{{ review.source | escape }}</h3>
+      {% if review.rating %}
+        <span><span class="rating-star" aria-hidden="true">★</span> {{ review.rating }} / 5</span>
+      {% endif %}
+    </div>
+    <p class="my1 italic">“{{ review.quote | escape }}”</p>
+    {{ review.author | escape }}
+    {% if review.date %} · {{ review.date | date: "%B %-d, %Y" }}{% endif %}
+    {% if review.note %} · {{ review.note | escape }}{% endif %}
+    · <a class="tracked" data-trk="review-{{ review.source | slugify }}"
+         href="{{ review.url | escape }}" target="_blank" rel="noopener">{{ review.link_text | escape }} <span aria-hidden="true">↗</span></a>
+  </div>
+</article>

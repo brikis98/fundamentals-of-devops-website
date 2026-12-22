@@ -1,0 +1,66 @@
+.book-entry {
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr);
+  align-items: center;
+  column-gap: 1.5rem;
+
+  .entry-logo {
+    width: 100%;
+    height: 4rem;
+    object-fit: contain;
+  }
+
+  > a {
+    grid-column: 3;
+  }
+
+  a {
+    white-space: nowrap;
+  }
+
+  @media (max-width: 40em) {
+    grid-template-columns: 3rem minmax(0, 1fr);
+    gap: .5rem 1rem;
+
+    .entry-logo {
+      height: 3rem;
+      align-self: start;
+    }
+
+    > a {
+      grid-column: 2;
+    }
+  }
+}
+
+.review-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 1rem;
+
+  .rating-star {
+    color: #eaa000;
+    font-size: 1.25rem;
+  }
+}
+
+.more-entries {
+  summary {
+    cursor: pointer;
+    list-style: none;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  &:not([open]) .collapse,
+  &[open] .expand {
+    display: none;
+  }
+}

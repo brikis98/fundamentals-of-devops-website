@@ -1,0 +1,34 @@
+- university: Tallinn University of Technology
+  course: Infrastructure as Code
+  logo: courses/taltech.svg
+  url: https://ois2.taltech.ee/uusois/subject/OIS3_ICA0024
+
+- university: Umm Al-Qura University
+  course: Software Development and Operations
+  logo: courses/uqu.png
+  url: https://drive.uqu.edu.sa/_/ccomp_se/files/9615aac5-c472-4e35-8931-cf529bda65da.pdf#page=5
+
+- university: St. Francis Institute of Technology
+  course: Software Product Development Tools and Techniques
+  logo: courses/sfit.png
+  url: https://www.sfit.ac.in/pdf/CMPN/CMPN__TE_Syllabus_Sem%20V%20%26%20VI_26-27_19-10-26%20%281%29.pdf#page=125
+
+- university: New Horizon College of Engineering
+  course: DevOps
+  logo: courses/nhce.png
+  url: https://department-of-computer-science-engineering.newhorizoncollegeofengineering.in/wp-content/uploads/2026/11/CSE-B.E-3rd-year-syllabus-book.pdf#page=84
+
+- university: JSS Science and Technology University
+  course: DevOps Automation
+  logo: courses/jss.png
+  url: https://oldsite.jssstuniv.in/wp-content/uploads/2026/10/MCA-Syllabus-2026-2028.pdf#page=117
+
+- university: SRTMU, Nanded
+  course: DevOps Fundaments
+  logo: courses/srtmu.png
+  url: https://www.cocsit.org.in/download/syllabus/2026-27/B.Sc_.-III-Year-Software-Development-Single-Major-Syllabus-2026-27.pdf#page=41
+
+- university: New Prince Shri Bhavani College of Engineering and Technology
+  course: DevOps
+  logo: courses/npsbcet.png
+  url: https://npsbcet.edu.in/wp-content/uploads/2026/05/MINOR-DEGREE.pdf#page=92
